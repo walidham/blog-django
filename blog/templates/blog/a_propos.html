@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ titre }}</title>
+</head>
+<body>
+    <h1>{{ titre }}</h1>
+    <p>Matières enseignées :</p>
+    <ul>
+        {% for matiere in matieres %}
+            <li>{{ forloop.counter }}. {{ matiere }}</li>
+        {% empty %}
+            <li>Aucune matière renseignée.</li>
+        {% endfor %}
+    </ul>
+    <p><a href="{% url 'accueil' %}">&larr; Retour à l'accueil</a></p>
+</body>
+</html>
